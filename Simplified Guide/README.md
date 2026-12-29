@@ -12,7 +12,7 @@ This guide will showcase the basic steps required, to connect your computer to y
 
 Using a separate NIC gives you the benefit of keeping your lab gear insulated from the internet and makes it easier for you to set up static IP addresses within a separate private network.
 This in term means, that the only devices on the private network, should be the lab instruments and your computer.
-Therefor keeping your home appliances and such outside of the private network and in term making device discovery and debugging in case of connectivity malfunctions simpler to perform.  
+Therefor keeping your home appliances and such outside of the private network, and in term making device discovery and debugging in case of connectivity malfunctions simpler to perform.  
   
 
 Steps on your PC:  
