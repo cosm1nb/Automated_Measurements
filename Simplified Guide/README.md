@@ -24,7 +24,7 @@ Steps on your PC:
 - Choose your enumeration technique, for me, the computer's NIC will be 10.0.0.1 and I will ascend from there with each additional instrument
 - Set your computer's IPv4 Address to manual and according to your chosen Address and Netmask
 - Deactivate IPv6 on the NIC dedicated to the private network (that way, it automatically falls back to IPv4)
-- Restrict your network from using any NIC, other than the one you are planning to use for the private network
+- Restrict your private network from using any NIC, other than the one you are planning to use for the private network
 - Apply changes (for Ubuntu KDE Plasma, I found that the NIC only applies the changes after being disconnected and reconnected to the network within the Network Settings)
   
   
