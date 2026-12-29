@@ -37,7 +37,5 @@ Steps on your Instrument:
   
 Connect your Instruments and Computer to your Network Switch.  
   
-This setup should be sufficient for you to be able to discover your device using pyvisa and therefor proving a successful connection.  
-
-  
+This setup should be sufficient for you to be able to discover your device using pyvisa and therefor proving a successful connection:  
 ![Test - Request Identification of Device on 10.0.0.2](image.png)
