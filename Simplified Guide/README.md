@@ -34,9 +34,10 @@ Steps on your Instrument:
 - Set your Netmask to your chosen mask, in my case 255.255.255.0
 - The Gateway is the access point to the broader network. I have mine set to 10.10.10.10 (nonexistent device on my network), because I could not choose to disable it.
 - Apply changes
+  
+Connect your Instruments and Computer to your Network Switch.  
+  
+This setup should be sufficient for you to be able to discover your device using pyvisa and therefor proving a successful connection.  
 
-
-This setup should be sufficient for you to be able to discover your device using pyvisa.  
-Especially for newer devices with dynamic gateways.
-
+  
 ![Test - Request Identification of Device on 10.0.0.2](image.png)
