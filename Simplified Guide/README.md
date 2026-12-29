@@ -1,4 +1,5 @@
 Simplified guide for setting up lab automation using pyvisa with pyvisa-py in an isolated private network  
+This represents an overview of the necessary undertakings, to establish a successful connection between your Computer and Instrument.
 
 Prerequisites:  
 - Computer with a second NIC (Network adapter), Ethernet Port  
