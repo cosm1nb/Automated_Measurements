@@ -38,3 +38,5 @@ Steps on your Instrument:
 
 This setup should be sufficient for you to be able to discover your device using pyvisa.  
 Especially for newer devices with dynamic gateways.
+
+![Test - Request Identification of Device on 10.0.0.2](image.png)
