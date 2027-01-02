@@ -28,6 +28,8 @@ $ sudo dmesg | grep tty
 - Test your connection
 
 Ensure that you set your Baud-Rate and Communication Terminations correctly.  
-To find those, consult your user manual for the best results, or with an AI-Query for the fastest.
+To find those, consult your user manual for the best results, or with an AI-Query for the fastest.  
+For best compatibility use the Default Baud-Rate after Instrument Boot-Up, especially for devices with volatile memory.  
+In case the Default has been changed, dive into the menu of your Instrument and find the correct values.  
 
 ![Test - Request Identification of Device ttyS4](image.png)
