@@ -9,7 +9,7 @@ Prerequisites:
 
 Ensure that your Zero-Modem-Cable/Adapter is compatible with your Make and Model of the Instrument.
 Especially for more advanced Instruments, which may use some pins of the Serial Interface for different purposes.
-Some manufacturers may choose to use pins to supply power to custom Periphery.
+Some manufacturers may choose to use pins to supply power to Custom Periphery.
 Make sure to not damage the Serial Interface on your computer, by choosing an inadequate harness.  
   
 
