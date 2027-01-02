@@ -29,3 +29,5 @@ $ sudo dmesg | grep tty
 
 Ensure that you set your Baud-Rate and Communication Terminations correctly.
 To find those, consult your user manual for the best results, or with an AI-Query for the fastest.
+
+![Test - Request Identification of Device ttyS4](image.png)
